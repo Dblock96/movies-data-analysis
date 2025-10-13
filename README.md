@@ -256,6 +256,19 @@ Results documented in: `jupyter_notebooks/hypothesis_testing.ipynb`
 - Documented model limitations and appropriate use cases
 - Ensured all visualisations include context and uncertainty indicators
 
+### 6) Continuous Monitoring & Improvement
+**Model governance framework:**
+- **Performance monitoring:** Regular validation against new data when available
+- **Bias detection:** Ongoing assessment of model fairness across different film categories
+- **Stakeholder feedback:** Incorporation of user feedback into model improvements
+- **Transparency reporting:** Clear documentation of model updates and changes
+
+**Responsible deployment practices:**
+- **User education:** Clear guidance on appropriate model use and limitations
+- **Confidence thresholds:** Explicit uncertainty quantification for all predictions
+- **Ethical review process:** Regular assessment of model impact and fairness
+- **Data protection compliance:** Adherence to privacy principles throughout lifecycle
+
 ## Machine Learning Results
 
 ### Model Performance Summary

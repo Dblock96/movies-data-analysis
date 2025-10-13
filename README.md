@@ -385,6 +385,28 @@ This project will be deployed as:
 - **ML Model:** Jupyter notebooks for technical users
 - **Documentation:** GitHub repository with comprehensive README
 
+## Technical Implementation Details
+
+### Model Architecture & Performance
+- **Champion Algorithm:** Gradient Boosting Regressor with hyperparameter optimisation
+- **Training Protocol:** 5-fold stratified cross-validation with temporal considerations
+- **Feature Engineering:** 49 engineered features from 9 original variables (545% expansion)
+- **Performance Metrics:** RMSE: 0.0473, R²: 99.54%, MAE: 0.0347
+- **Validation Strategy:** Temporal split to prevent data leakage, era-based stratification
+
+### Statistical Methodology
+- **Hypothesis Testing:** 6 formal tests with Bonferroni correction (α = 0.008)
+- **Effect Size Reporting:** Cohen's d, eta-squared, Cramér's V for practical significance
+- **Multiple Comparison Correction:** Conservative approach to reduce Type I errors
+- **Confidence Intervals:** 95% CIs reported for all statistical estimates
+- **Power Analysis:** Post-hoc power calculations confirming adequate sample sizes
+
+### Data Pipeline Architecture
+- **ETL Process:** Automated data cleaning with validation checkpoints
+- **Feature Store:** Structured approach to feature versioning and documentation
+- **Model Registry:** Systematic model comparison and selection framework
+- **Reproducibility:** Seed-controlled randomisation and environment documentation
+
 ## Main Data Analysis Libraries
 
 ### Primary Analysis Tools

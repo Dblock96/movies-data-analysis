@@ -389,7 +389,11 @@ This project will be deployed as:
 - Statistical charts generated from hypothesis testing results
 
 ### Acknowledgements
+- **Code Institute** for providing comprehensive data analytics curriculum and project guidance
+- **Code Institute tutors** for technical support and methodology guidance throughout the project
+- **Code Institute peers** for collaborative learning, feedback, and knowledge sharing
 - **Data science community** for open-source tools and methodologies
 - **TMDB** for providing comprehensive movie database
 - **Kaggle** for dataset hosting and accessibility
 - **Academic research** in statistical testing and machine learning validation
+- **Python community** for developing and maintaining the excellent libraries used in this analysis
